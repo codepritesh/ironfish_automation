@@ -1,0 +1,14 @@
+ironfish start --datadir=/mnt/ssd/ironfish-data
+
+ironfish status --datadir=/mnt/ssd/ironfish-data
+
+nohup ironfish start --datadir=/mnt/ssd/ironfish-data &
+
+nohup ironfish start --datadir=/mnt/ssd/ironfish-data > /dev/null 2>&1 &
+
+ps aux | grep ironfish
+
+
+/mnt/ssd/pritesh/ironfish.sh
+
+* * * * * /mnt/ssd/pritesh/ironfish.sh
